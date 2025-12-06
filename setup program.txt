@@ -1,0 +1,7 @@
+Installasi Insight face (Retina Face + Arc Face)
+- Install python versi 3.11
+- pip install insightface-0.7.3-cp311-cp311-win_amd64.whl
+- pip install "numpy>=1.24,<1.26"
+
+Insightface hanya bisa di python 3.11
+- C:\Users\ADVAN\AppData\Local\Programs\Python\faceenv\Scripts\activate
